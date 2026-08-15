@@ -1,0 +1,337 @@
+{
+  "ok": true,
+  "checks": 66,
+  "errors": [],
+  "results": [
+    {
+      "name": "Built-in engine self-test",
+      "ok": true,
+      "detail": "{\"ok\": true, \"checks\": [{\"name\": \"world loaded\", \"ok\": true}, {\"name\": \"block add\", \"ok\": true}, {\"name\": \"block remove\", \"ok\": true}, {\"name\": \"offline AI plan\", \"ok\": true}, {\"name\": \"world serialises\", \"ok\": true}, {\"name\": \"play starts\", \"ok\": true}]}"
+    },
+    {
+      "name": "Eight kid starter worlds",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "blockQuest: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'blockQuest', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 5 stars and conquer the castle!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "blockQuest: hero start",
+      "ok": true,
+      "detail": "{'id': 'blockQuest', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 5 stars and conquer the castle!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "blockQuest: finish goal",
+      "ok": true,
+      "detail": "{'id': 'blockQuest', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 5 stars and conquer the castle!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "blockQuest: quest text",
+      "ok": true,
+      "detail": "{'id': 'blockQuest', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 5 stars and conquer the castle!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "obby: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'obby', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Jump across the clouds and reach the rainbow flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "obby: hero start",
+      "ok": true,
+      "detail": "{'id': 'obby', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Jump across the clouds and reach the rainbow flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "obby: finish goal",
+      "ok": true,
+      "detail": "{'id': 'obby', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Jump across the clouds and reach the rainbow flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "obby: quest text",
+      "ok": true,
+      "detail": "{'id': 'obby', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Jump across the clouds and reach the rainbow flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "petRescue: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'petRescue', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Find 3 lost pets and bring them to the glowing flag!', 'entities': 7, 'rules': 0}"
+    },
+    {
+      "name": "petRescue: hero start",
+      "ok": true,
+      "detail": "{'id': 'petRescue', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Find 3 lost pets and bring them to the glowing flag!', 'entities': 7, 'rules': 0}"
+    },
+    {
+      "name": "petRescue: finish goal",
+      "ok": true,
+      "detail": "{'id': 'petRescue', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Find 3 lost pets and bring them to the glowing flag!', 'entities': 7, 'rules': 0}"
+    },
+    {
+      "name": "petRescue: quest text",
+      "ok": true,
+      "detail": "{'id': 'petRescue', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Find 3 lost pets and bring them to the glowing flag!', 'entities': 7, 'rules': 0}"
+    },
+    {
+      "name": "treasureIsland: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'treasureIsland', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Find the golden key, open the chest and reach the boat flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "treasureIsland: hero start",
+      "ok": true,
+      "detail": "{'id': 'treasureIsland', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Find the golden key, open the chest and reach the boat flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "treasureIsland: finish goal",
+      "ok": true,
+      "detail": "{'id': 'treasureIsland', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Find the golden key, open the chest and reach the boat flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "treasureIsland: quest text",
+      "ok": true,
+      "detail": "{'id': 'treasureIsland', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Find the golden key, open the chest and reach the boat flag!', 'entities': 10, 'rules': 0}"
+    },
+    {
+      "name": "monsterMaze: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'monsterMaze', 'size': 23, 'blocks': 529, 'spawn': True, 'goal': True, 'mission': 'Find 4 crystals and escape the monster maze!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "monsterMaze: hero start",
+      "ok": true,
+      "detail": "{'id': 'monsterMaze', 'size': 23, 'blocks': 529, 'spawn': True, 'goal': True, 'mission': 'Find 4 crystals and escape the monster maze!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "monsterMaze: finish goal",
+      "ok": true,
+      "detail": "{'id': 'monsterMaze', 'size': 23, 'blocks': 529, 'spawn': True, 'goal': True, 'mission': 'Find 4 crystals and escape the monster maze!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "monsterMaze: quest text",
+      "ok": true,
+      "detail": "{'id': 'monsterMaze', 'size': 23, 'blocks': 529, 'spawn': True, 'goal': True, 'mission': 'Find 4 crystals and escape the monster maze!', 'entities': 11, 'rules': 0}"
+    },
+    {
+      "name": "spaceBase: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'spaceBase', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 4 power crystals and repair the star portal!', 'entities': 9, 'rules': 0}"
+    },
+    {
+      "name": "spaceBase: hero start",
+      "ok": true,
+      "detail": "{'id': 'spaceBase', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 4 power crystals and repair the star portal!', 'entities': 9, 'rules': 0}"
+    },
+    {
+      "name": "spaceBase: finish goal",
+      "ok": true,
+      "detail": "{'id': 'spaceBase', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 4 power crystals and repair the star portal!', 'entities': 9, 'rules': 0}"
+    },
+    {
+      "name": "spaceBase: quest text",
+      "ok": true,
+      "detail": "{'id': 'spaceBase', 'size': 22, 'blocks': 484, 'spawn': True, 'goal': True, 'mission': 'Collect 4 power crystals and repair the star portal!', 'entities': 9, 'rules': 0}"
+    },
+    {
+      "name": "candyRace: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'candyRace', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Race through Candy Land and reach the giant lollipop!', 'entities': 12, 'rules': 0}"
+    },
+    {
+      "name": "candyRace: hero start",
+      "ok": true,
+      "detail": "{'id': 'candyRace', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Race through Candy Land and reach the giant lollipop!', 'entities': 12, 'rules': 0}"
+    },
+    {
+      "name": "candyRace: finish goal",
+      "ok": true,
+      "detail": "{'id': 'candyRace', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Race through Candy Land and reach the giant lollipop!', 'entities': 12, 'rules': 0}"
+    },
+    {
+      "name": "candyRace: quest text",
+      "ok": true,
+      "detail": "{'id': 'candyRace', 'size': 24, 'blocks': 576, 'spawn': True, 'goal': True, 'mission': 'Race through Candy Land and reach the giant lollipop!', 'entities': 12, 'rules': 0}"
+    },
+    {
+      "name": "blank: complete block grid",
+      "ok": true,
+      "detail": "{'id': 'blank', 'size': 20, 'blocks': 400, 'spawn': True, 'goal': True, 'mission': 'Build anything, then reach the flag!', 'entities': 2, 'rules': 0}"
+    },
+    {
+      "name": "blank: hero start",
+      "ok": true,
+      "detail": "{'id': 'blank', 'size': 20, 'blocks': 400, 'spawn': True, 'goal': True, 'mission': 'Build anything, then reach the flag!', 'entities': 2, 'rules': 0}"
+    },
+    {
+      "name": "blank: finish goal",
+      "ok": true,
+      "detail": "{'id': 'blank', 'size': 20, 'blocks': 400, 'spawn': True, 'goal': True, 'mission': 'Build anything, then reach the flag!', 'entities': 2, 'rules': 0}"
+    },
+    {
+      "name": "blank: quest text",
+      "ok": true,
+      "detail": "{'id': 'blank', 'size': 20, 'blocks': 400, 'spawn': True, 'goal': True, 'mission': 'Build anything, then reach the flag!', 'entities': 2, 'rules': 0}"
+    },
+    {
+      "name": "Treasure Island starts from UI",
+      "ok": true,
+      "detail": "island"
+    },
+    {
+      "name": "Treasure chest is required",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "Star placement tool exists",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "Canvas adds a gameplay thing",
+      "ok": true,
+      "detail": "10->11"
+    },
+    {
+      "name": "Offline AI selects space style",
+      "ok": true,
+      "detail": "space"
+    },
+    {
+      "name": "Offline AI creates robots",
+      "ok": true,
+      "detail": "['spawn', 'goal', 'friend', 'gem', 'gem', 'gem', 'gem', 'robot', 'robot', 'robot', 'robot', 'robot', 'gem']"
+    },
+    {
+      "name": "Offline AI cleans request into a title",
+      "ok": true,
+      "detail": "Space Robot Crystal Quest"
+    },
+    {
+      "name": "Offline AI creates required gems",
+      "ok": true,
+      "detail": "gems=5 target=5"
+    },
+    {
+      "name": "Parent setup explains Google + Gemini",
+      "ok": true,
+      "detail": "\ud83d\udd12 Parent: Google + Gemini setup\n\nGoogle sign-in identifies the parent and protects private cloud saves. It does not automatically grant Gemini access. Gemini is connected through a parent-owned Firebase project so no private AI key is placed in this game maker.\n\nOne-time Firebase setup: Create a Fir"
+    },
+    {
+      "name": "No raw Gemini API key field",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Firebase config field exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Play engine starts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Build panel hidden while playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Inspector hidden while playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Quest HUD visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Returns to building",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Saved world appears on device",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "Editable world export works",
+      "ok": true,
+      "detail": "28275"
+    },
+    {
+      "name": "Playable HTML export works",
+      "ok": true,
+      "detail": "277908"
+    },
+    {
+      "name": "Export boots directly into play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Export HUD visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Export editor hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Export has no runtime errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Crystal-Castle-Quest.html: boots into play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Crystal-Castle-Quest.html: no runtime errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cloud-Leap-Obby.html: boots into play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cloud-Leap-Obby.html: no runtime errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Lost-Pets-Rescue.html: boots into play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Lost-Pets-Rescue.html: no runtime errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pirate-Treasure-Island.html: boots into play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pirate-Treasure-Island.html: no runtime errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Tablet starter screen visible",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

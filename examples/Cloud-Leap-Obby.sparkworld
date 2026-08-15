@@ -1,0 +1,1503 @@
+{
+  "format": "SparkForgeWorld",
+  "version": 2,
+  "appVersion": "2.0.0",
+  "id": "world_msuv70zz_32hbah",
+  "name": "Cloud Leap Obby",
+  "author": "Little Builder",
+  "createdAt": "2026-08-15T21:04:56.783Z",
+  "updatedAt": "2026-08-15T21:04:56.783Z",
+  "size": 24,
+  "theme": "sky",
+  "weather": "clouds",
+  "timeOfDay": 0.25,
+  "blocks": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "crystal",
+      "crystal",
+      "crystal",
+      "crystal"
+    ],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [
+      "cloud",
+      "cloud",
+      "cloud"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "entities": [
+    {
+      "id": "jumpPad_msuv70zz_761mf2",
+      "type": "jumpPad",
+      "x": 9.5,
+      "y": 16.5,
+      "name": "Jump Pad",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "checkpoint_msuv70zz_ilc8gx",
+      "type": "checkpoint",
+      "x": 12.5,
+      "y": 18.5,
+      "name": "Checkpoint 1",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "jumpPad_msuv70zz_pexkie",
+      "type": "jumpPad",
+      "x": 18.5,
+      "y": 12.5,
+      "name": "Jump Pad",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "checkpoint_msuv70zz_vin3mi",
+      "type": "checkpoint",
+      "x": 15.5,
+      "y": 9.5,
+      "name": "Checkpoint 2",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "jumpPad_msuv70zz_lnxt4f",
+      "type": "jumpPad",
+      "x": 8.5,
+      "y": 5.5,
+      "name": "Jump Pad",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "spawn_msuv70zz_othi0x",
+      "type": "spawn",
+      "x": 3.5,
+      "y": 20.5,
+      "name": "Hero Start",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "goal_msuv70zz_3nlnd0",
+      "type": "goal",
+      "x": 4.5,
+      "y": 3.5,
+      "name": "Finish Flag",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "star_msuv70zz_97mvw4",
+      "type": "star",
+      "x": 9.5,
+      "y": 16.5,
+      "name": "Star",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "star_msuv70zz_9is5q6",
+      "type": "star",
+      "x": 18.5,
+      "y": 12.5,
+      "name": "Star",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    },
+    {
+      "id": "star_msuv70zz_11uu57",
+      "type": "star",
+      "x": 8.5,
+      "y": 5.5,
+      "name": "Star",
+      "dialogue": "",
+      "colour": null,
+      "behaviour": "idle",
+      "speed": 0.9,
+      "reward": null,
+      "portalGroup": null
+    }
+  ],
+  "behaviours": [],
+  "avatar": {
+    "skin": "#f0b989",
+    "shirt": "#6350e8",
+    "trousers": "#33518f",
+    "hair": "#5b3825",
+    "hat": "cap",
+    "face": "smile"
+  },
+  "rules": {
+    "gameMode": "obby",
+    "mission": "Jump across the clouds and reach the rainbow flag!",
+    "collectType": "star",
+    "collectTarget": 0,
+    "mustReachGoal": true,
+    "hearts": 5,
+    "timeLimit": 0,
+    "enemiesHurt": true,
+    "voidRespawn": true,
+    "allowPlayBuilding": false,
+    "petTarget": 0,
+    "winMessage": "Amazing! You completed the world!"
+  },
+  "story": {
+    "intro": "Welcome, builder! Your adventure starts now.",
+    "ending": "The world is safe because of you!"
+  },
+  "coverArt": null,
+  "metadata": {
+    "template": "obby"
+  }
+}

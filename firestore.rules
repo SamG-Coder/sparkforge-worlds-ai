@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/projects/{projectId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+
+      allow read, delete: if isOwner();
+
+      allow create, update: if isOwner()
+        && request.resource.data.keys().hasOnly([
+          'name', 'theme', 'updatedAt', 'updatedAtClient', 'appVersion', 'data'
+        ])
+        && request.resource.data.name is string
+        && request.resource.data.theme is string
+        && request.resource.data.updatedAtClient is string
+        && request.resource.data.appVersion is string
+        && request.resource.data.data is string
+        && request.resource.data.data.size() < 850000;
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "SparkForge Worlds AI",
+  "short_name": "SparkForge",
+  "description": "Build block worlds, quests and games with kid-friendly tools and optional private Gemini AI.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape-primary",
+  "background_color": "#f6f7fc",
+  "theme_color": "#5a45ff",
+  "categories": [
+    "education",
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icons/sparkforge-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/sparkforge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

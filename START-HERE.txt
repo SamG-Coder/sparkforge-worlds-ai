@@ -1,0 +1,24 @@
+SPARKFORGE WORLDS AI — START HERE
+=================================
+
+1. Double-click “Start SparkForge.bat”.
+2. Pick a starter world.
+3. Build, add characters and press Play.
+
+The game maker works immediately without an account. Its offline AI demo can create
+basic worlds without sending prompts anywhere.
+
+FOR REAL GEMINI + GOOGLE CLOUD SAVES
+------------------------------------
+A parent must complete SETUP-GOOGLE-GEMINI.md once. Google sign-in and Gemini access
+are separate services; the Firebase project safely joins them. Do not paste a Gemini
+API key or service-account key into the editor.
+
+QUICK ALTERNATIVES
+------------------
+- Open SparkForge-Worlds-AI.html for the one-file offline editor.
+- Open any .html file in the examples folder to play a finished example.
+- Import the matching .sparkworld file to edit an example.
+
+Keep the black launcher window open while using Google sign-in or Gemini locally.
+Press Ctrl+C in that window to stop the local server.
